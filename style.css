@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+}
+
+ul {
+    color: darkred;
+}
+
+section {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+section:hover {
+    transform: scale(1.03);
+
+}
+main {
+    max-width: 700px;
+    margin: auto;
+}
+main {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+section {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.2);
+}
+.liens {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  background: darkblue;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}  /* 👈 cette accolade manquait */
+
+body.dark {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+body.dark section {
+  background-color: #2a2a2a;
+}
+
+body.dark a {
+  color: white;
+}
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#taskList li.done span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.deleteBtn {
+  margin-left: 12px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
